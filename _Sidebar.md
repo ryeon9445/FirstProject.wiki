@@ -1,1 +1,1 @@
-[GitHub](https://github.com/)
+[test](https://github.com/ryeon9445/FirstProject/wiki/test)
